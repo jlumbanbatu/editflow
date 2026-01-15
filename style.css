@@ -1,0 +1,80 @@
+/* Reset Dasar */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* Container & Layout */
+.container {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #2d2d2d;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Header & Nav */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #444;
+}
+
+h1 { color: #bb86fc; }
+h2 { color: #03dac6; margin-bottom: 15px; }
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 10px;
+    padding: 5px 10px;
+    background: #333;
+    border-radius: 4px;
+}
+nav a:hover { background: #bb86fc; color: #000; }
+
+/* Form Elements */
+.form-group { margin-bottom: 15px; }
+label { display: block; margin-bottom: 5px; color: #aaa; }
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    background: #404040;
+    border: 1px solid #555;
+    color: #fff;
+    border-radius: 4px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background: #bb86fc;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+}
+button:hover { background: #9965f4; }
+
+/* Tables (Untuk Admin) */
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { padding: 10px; border: 1px solid #444; text-align: left; }
+th { background-color: #333; color: #03dac6; }
+tr:nth-child(even) { background-color: #262626; }
+
+/* Status Badges */
+.badge { padding: 5px 10px; border-radius: 4px; font-size: 0.8em; font-weight: bold; color: #000; }
+.badge-Pending { background-color: #ffcf44; }
+.badge-Proses { background-color: #448aff; }
+.badge-Revisi { background-color: #ff5252; }
+.badge-Selesai { background-color: #00e676; }
+
+/* Utilities */
+.alert { padding: 15px; background: #03dac6; color: #000; margin-bottom: 20px; border-radius: 4px; text-align: center; }
+.card { background: #404040; padding: 15px; margin-bottom: 15px; border-radius: 4px; border-left: 5px solid #bb86fc; }
